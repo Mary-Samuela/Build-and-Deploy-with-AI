@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VibeTunes</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header id="header" class="header">
+      <h1 id="appName">VibeTunes</h1>
+      <input id="searchBar" type="text" placeholder="Search songs..." />
+    </header>
+
+    <!-- Main Music Player -->
+    <main id="musicPlayer" class="player">
+      <img
+        id="currentCover"
+        src="https://via.placeholder.com/200"
+        alt="Current Song Cover"
+      />
+      <div class="song-info">
+        <p id="songTitle">Song Title</p>
+        <p id="artistName">Artist Name</p>
+      </div>
+      <div class="controls">
+        <button id="prevBtn" class="glow-btn">⏮</button>
+        <button id="playBtn" class="glow-btn">▶️</button>
+        <button id="nextBtn" class="glow-btn">⏭</button>
+      </div>
+      <input id="progressBar" type="range" min="0" max="100" value="0" />
+    </main>
+
+    <!-- Top Tracks Section -->
+    <section id="topTracks" class="top-tracks">
+      <h2>Top Tracks</h2>
+      <div class="track-list">
+        <img id="track1" src="https://via.placeholder.com/150" alt="Track 1" />
+        <img id="track2" src="https://via.placeholder.com/150" alt="Track 2" />
+        <img id="track3" src="https://via.placeholder.com/150" alt="Track 3" />
+        <img id="track4" src="https://via.placeholder.com/150" alt="Track 4" />
+        <img id="track5" src="https://via.placeholder.com/150" alt="Track 5" />
+      </div>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>
